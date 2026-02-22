@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>join and pop</title>
+    </head>
+
+    <body>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <script>
+            var fruits=["apple","banana","jackfruit","mango"];
+            document.getElementById("demo").innerHTML=fruits.join("~");
+
+            document.getElementById("demo1").innerHTML=fruits;
+
+            fruits.pop();
+            document.getElementById("demo2").innerHTML=fruits;
+        </script>
+    </body>
+</html>
